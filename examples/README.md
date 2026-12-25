@@ -9,6 +9,7 @@ java -cp out dev.jitain.examples.IdempotencyKeyStore
 java -cp out dev.jitain.examples.BoundedExecutorExample
 java -cp out dev.jitain.examples.RetryWithBackoff
 java -cp out dev.jitain.examples.Money
+java -cp out dev.jitain.examples.TokenBucketRateLimiter
 ```
 
 | Example | Pattern |
@@ -17,3 +18,4 @@ java -cp out dev.jitain.examples.Money
 | `BoundedExecutorExample` | Bounded thread pool + queue with explicit rejection |
 | `RetryWithBackoff` | Bounded retries, exponential backoff, jitter, deadline |
 | `Money` | Validated value object; `BigDecimal`, explicit rounding |
+| `TokenBucketRateLimiter` | Token-bucket rate limiting with burst + steady refill |
