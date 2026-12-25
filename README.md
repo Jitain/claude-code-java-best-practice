@@ -28,6 +28,7 @@ standards a production system needs.
 | Testing strategy for AI-assisted changes | [docs/testing.md](docs/testing.md) |
 | Reviewing AI-generated code like a senior engineer | [docs/code-review-with-ai.md](docs/code-review-with-ai.md) |
 | Security, secrets, and personal-data handling | [docs/security-and-data.md](docs/security-and-data.md) |
+| Rate-limiting algorithms and distributed deployment | [docs/rate-limiting.md](docs/rate-limiting.md) |
 
 Templates you can copy into your own project:
 
@@ -40,8 +41,8 @@ Templates you can copy into your own project:
 Runnable examples (plain Java 17, no external dependencies):
 
 - `examples/` — idempotency keys, bounded executors, retry with backoff and
-  jitter, and validated value objects. Each example has a `main` method with
-  self-checks so you can compile and run it directly.
+  jitter, validated value objects, and token-bucket rate limiting. Each example has
+  a `main` method with self-checks so you can compile and run it directly.
 
 ## Core principles
 
