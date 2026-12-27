@@ -14,7 +14,7 @@ java -cp out dev.jitain.examples.TokenBucketRateLimiter
 
 | Example | Pattern |
 | --- | --- |
-| `IdempotencyKeyStore` | Dedupe retried requests/consumers by key with expiry |
+| `IdempotencyKeyStore` | Thread-safe claim/complete store with fingerprint conflicts, in-progress duplicate handling, result replay, and TTL; see [the idempotency guide](../docs/idempotency.md) |
 | `BoundedExecutorExample` | Bounded thread pool + queue with explicit rejection |
 | `RetryWithBackoff` | Bounded retries, exponential backoff, jitter, deadline |
 | `Money` | Validated value object; `BigDecimal`, explicit rounding |
