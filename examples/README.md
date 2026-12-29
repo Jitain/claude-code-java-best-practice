@@ -10,6 +10,7 @@ java -cp out dev.jitain.examples.BoundedExecutorExample
 java -cp out dev.jitain.examples.RetryWithBackoff
 java -cp out dev.jitain.examples.Money
 java -cp out dev.jitain.examples.TokenBucketRateLimiter
+javac -d out src/main/java/dev/jitain/examples/CircuitBreaker.java && java -cp out dev.jitain.examples.CircuitBreaker
 ```
 
 | Example | Pattern |
