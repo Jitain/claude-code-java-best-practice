@@ -30,6 +30,7 @@ standards a production system needs.
 | Security, secrets, and personal-data handling | [docs/security-and-data.md](docs/security-and-data.md) |
 | Rate-limiting algorithms and distributed deployment | [docs/rate-limiting.md](docs/rate-limiting.md) |
 | Idempotency keys, request fingerprints, and safe retries | [docs/idempotency.md](docs/idempotency.md) |
+| Circuit breakers for failing dependencies | [docs/circuit-breaker.md](docs/circuit-breaker.md) |
 
 Templates you can copy into your own project:
 
@@ -43,7 +44,7 @@ Runnable examples (plain Java 17, no external dependencies):
 
 - `examples/` — [idempotency key store](examples/src/main/java/dev/jitain/examples/IdempotencyKeyStore.java),
   bounded executors, retry with backoff and jitter, validated value objects,
-  and token-bucket rate limiting. Each example has a `main` method with
+  token-bucket rate limiting, and circuit breaking. Each example has a `main` method with
   self-checks so you can compile and run it directly.
 
 ## Core principles
