@@ -19,3 +19,4 @@ java -cp out dev.jitain.examples.TokenBucketRateLimiter
 | `RetryWithBackoff` | Bounded retries, exponential backoff, jitter, deadline |
 | `Money` | Validated value object; `BigDecimal`, explicit rounding |
 | `TokenBucketRateLimiter` | Token-bucket rate limiting with burst + steady refill |
+| [`CircuitBreaker`](src/main/java/dev/jitain/examples/CircuitBreaker.java) | Thread-safe CLOSED/OPEN/HALF_OPEN dependency protection; see [the circuit-breaker guide](../docs/circuit-breaker.md) |
